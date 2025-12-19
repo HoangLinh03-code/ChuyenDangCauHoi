@@ -1,0 +1,12 @@
+pypandoc
+docxcompose
+python-docx
+PyQt5
+pywin32
+pillow
+python-dotenv
+google-auth
+google-auth-oauthlib
+google-auth-httplib2
+google-cloud-aiplatform
+rapidfuzz

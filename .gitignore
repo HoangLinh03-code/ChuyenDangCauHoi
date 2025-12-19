@@ -1,0 +1,27 @@
+# Environment variables
+.env
+
+# Build artifacts
+/build/
+/dist/
+
+# Logs and temporary files
+/logdir/
+/temp_markdown_conversion/
+venv/
+# Python cache
+__pycache__/
+*.pyc
+*.spec
+*.docx
+*.io
+build.code.txt
+*.rar
+final_report.txt
+*.ico
+script.iss
+# Specific project folders (using a wildcard to match all similar folders)
+/Toán lớp*/
+
+# Potentially other sensitive files
+api_keys.json
